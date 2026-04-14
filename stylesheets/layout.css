@@ -1,0 +1,41 @@
+body {
+  background: #0f0f0f;
+  font-family: sans-serif;
+}
+
+.form {
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 15px;
+  border-radius: 20px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: none;
+}
+
+.back {
+  background: #2a2a2a;
+  color: white;
+}
+
+.next {
+  background: #5c6f87;
+  color: white;
+}
